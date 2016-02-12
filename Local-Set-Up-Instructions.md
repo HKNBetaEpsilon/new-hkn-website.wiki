@@ -1,6 +1,3 @@
-A HKN Website Using Django
-==========
-
 Set up on a Unix-like enviroment (Windows you're on your own)
 ==========
 
