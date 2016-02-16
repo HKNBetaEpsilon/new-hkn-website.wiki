@@ -23,7 +23,7 @@ development environment set up, do the following:
         $ cd src
         $ python manage.py migrate
 
-4. Run the server as a Localhost
+4. Run the server
 
         $ python manage.py runserver
 
