@@ -27,7 +27,7 @@ development environment set up, do the following:
 
         $ python manage.py runserver
 
-5. Open your web browser and go to http://127.0.0.1:8000/ (do not use localhost:8000)
+5. Open your web browser and go to http://127.0.0.1:8000/ **(do not use localhost:8000)**
 
 6. To set up log in with your uniqname, do the following:
   1. Run this command and follow the promts (**do not** use your uniqname as the username)
