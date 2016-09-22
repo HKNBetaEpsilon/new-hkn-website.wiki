@@ -1,4 +1,4 @@
-Set up on a Unix-like enviroment (Windows you're on your own)
+Set up
 ==========
 
 This website is built with the [Django Framework](https://www.djangoproject.com/). To get a
