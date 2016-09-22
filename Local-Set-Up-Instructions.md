@@ -12,7 +12,7 @@ development environment set up, do the following:
 
         $ cd new-hkn-website
         $ virtualenv venv
-        $ source venv/bin/activate (On Windows: $ .\venv\Scripts\activate)
+        $ source venv/bin/activate (On Windows: .\venv\Scripts\activate)
 
 2. Install the dependencies:
 
