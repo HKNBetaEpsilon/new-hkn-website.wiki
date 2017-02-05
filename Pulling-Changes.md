@@ -1,4 +1,4 @@
-* ssh into server
+* ssh into server (hkn.eecs.umich.edu)
 * sudo su hkn
 * cd /home/hkn
 * source /venv/bin/activate
