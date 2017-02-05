@@ -1,6 +1,8 @@
 * ssh into server
 * sudo su hkn
-* cd /home/hkn/new-hkn-website/src
+* cd /home/hkn
+* source /venv/bin/activate
+* cd new-hkn-website/src
 * git pull
 * python manage.py migrate
 * python manage.py collectstatic
