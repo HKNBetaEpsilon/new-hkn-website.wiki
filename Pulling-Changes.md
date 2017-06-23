@@ -7,4 +7,4 @@
 * python manage.py migrate
 * python manage.py collectstatic
 * exit
-* sudo supervisorctl restart hkn
+* sudo systemctl restart hkn
