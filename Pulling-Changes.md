@@ -1,7 +1,7 @@
 * ssh into server (hkn.eecs.umich.edu)
 * sudo su hkn
 * cd /home/hkn
-* source venv/bin/activate
+* source new_venv/bin/activate
 * cd new-hkn-website/src
 * git pull
 * python manage.py migrate
