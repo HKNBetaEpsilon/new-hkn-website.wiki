@@ -1,4 +1,4 @@
-Supervisor sucks relative to systemd, so if you ever update to an Ubuntu 16.04 or newer VM, you should replace it.
+**Supervisor has been replaced by [[Systemd]].  Please see updated information on that wiki page. This one remains just in case.**
 
 Supervisor is what runs the production Python webapp for HKN, which nginx then forwards requests to. It is configured at `/etc/supervisor/conf.d`.
 
