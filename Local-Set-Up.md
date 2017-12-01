@@ -17,7 +17,6 @@ development environment set up, do the following:
         $ source venv/bin/activate (On Windows: .\venv\Scripts\activate)
 
 3. Install the dependencies:
-
         $ pip install -r requirements.txt
 
 4. Create the database
