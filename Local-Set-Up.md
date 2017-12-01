@@ -8,28 +8,30 @@ development environment set up, do the following:
 
         $ git clone https://github.com/nimmerman/new-hkn-website.git
 
-1. Setup virtualenv with Python:
+2. Setup virtualenv with Python:
+        Note: If you do not have virtualenv installed, please install it via pip or another package manager.
+        Can be installed here: [here](https://virtualenv.pypa.io/en/stable/installation/)
 
         $ cd new-hkn-website
         $ virtualenv venv
         $ source venv/bin/activate (On Windows: .\venv\Scripts\activate)
 
-2. Install the dependencies:
+3. Install the dependencies:
 
         $ pip install -r requirements.txt
 
-3. Create the database
+4. Create the database
 
         $ cd src
         $ python manage.py migrate
 
-4. Run the server
+5. Run the server
 
         $ python manage.py runserver
 
-5. Open your web browser and go to http://127.0.0.1:8000/ **(do not use localhost:8000)**
+6. Open your web browser and go to http://127.0.0.1:8000/ **(do not use localhost:8000)**
 
-6. To set up log in with your uniqname, do the following:
+7. To set up log in with your uniqname, do the following:
   1. Run this command and follow the promts (**do not** use your uniqname as the username)
     
         $ python manage.py createsuperuser
@@ -41,7 +43,7 @@ development environment set up, do the following:
   6. In navigation bar at the top right corner, click "logout" and the "view site"
   7. Click "login" and login in with your uniqname
 
-7. If you would like to give your uniqname account superuser status (be able to view the tools tab and electee managment tab)
+8. If you would like to give your uniqname account superuser status (be able to view the tools tab and electee managment tab)
   1. Go to http://127.0.0.1:8000/admin and login in as with the superuser you created in step 6
   2. Under the AUTHENTICATION AND AUTHORIZATION section click on Users
   3. Click on your uniqname
