@@ -53,7 +53,7 @@ development environment set up, do the following:
 	7. Click "login" and login in with your uniqname
 
 8. If you would like to give your uniqname account superuser status (be able to view the tools tab and electee managment tab)
-	1. Go to http://127.0.0.1:8000/admin and login in as with the superuser you created in step 6
+	1. Go to http://127.0.0.1:8000/admin and login in as with the superuser you created in step 8
 	2. Under the AUTHENTICATION AND AUTHORIZATION section click on Users
 	3. Click on your uniqname
 	4. Under Permissions, check the boxes "Staff status" and "Superuser status" and click "Save"
