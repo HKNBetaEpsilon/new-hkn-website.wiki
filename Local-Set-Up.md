@@ -24,17 +24,17 @@ We have a file called secret.py that contains a secret key stored on the server.
         $ virtualenv venv
         $ source venv/bin/activate (On Windows: .\venv\Scripts\activate)
 
-3. Install the dependencies:
+1. Install the dependencies:
 
         Note: Pillow installation may require additional dependencies. See [here](https://askubuntu.com/questions/547656/install-pillow-on-ubuntu-14-04) for more info.
         $ pip install -r requirements.txt
 
-4. Create the database
+1. Create the database
 
         $ cd src
         $ python manage.py migrate
 
-5. Run the server
+1. Run the server
 
         $ python manage.py runserver
 
