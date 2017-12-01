@@ -41,16 +41,16 @@ development environment set up, do the following:
 6. Open your web browser and go to http://127.0.0.1:8000/ **(do not use localhost:8000)**
 
 7. To set up log in with your uniqname, do the following:
-  1. Run this command and follow the promts (**do not** use your uniqname as the username)
+	1. Run this command and follow the promts (**do not** use your uniqname as the username)
     
-        $ python manage.py createsuperuser
+		$ python manage.py createsuperuser
 
-  2. Navigate to http://127.0.0.1:8000/admin and login in as the user you just created
-  3. At the bottom of the page, click on "Members" under the "Users" Section
-  4. In the top right corner, click on "Add Member"
-  5. Type in your uniqname and click "save"
-  6. In navigation bar at the top right corner, click "logout" and the "view site"
-  7. Click "login" and login in with your uniqname
+	2. Navigate to http://127.0.0.1:8000/admin and login in as the user you just created
+	3. At the bottom of the page, click on "Members" under the "Users" Section
+	4. In the top right corner, click on "Add Member"
+	5. Type in your uniqname and click "save"
+	6. In navigation bar at the top right corner, click "logout" and the "view site"
+	7. Click "login" and login in with your uniqname
 
 8. If you would like to give your uniqname account superuser status (be able to view the tools tab and electee managment tab)
   1. Go to http://127.0.0.1:8000/admin and login in as with the superuser you created in step 6
