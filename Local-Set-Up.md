@@ -9,12 +9,14 @@ development environment set up, do the following:
         $ git clone https://github.com/nimmerman/new-hkn-website.git
 
 2. Set up the secret key:
+
 We have a file called secret.py that contains a secret key stored on the server. You must add this file locally as well.Add this file to /src/hknWebsiteProject (same folder as settings.py) and put the following in:
 
         SECRET_KEY="NOTHING"
 
 
 2. Setup virtualenv with Python:
+
         Note: If you do not have virtualenv installed, please install it via pip or another package manager.
         Can be installed here: [here](https://virtualenv.pypa.io/en/stable/installation/)
 
@@ -23,6 +25,7 @@ We have a file called secret.py that contains a secret key stored on the server.
         $ source venv/bin/activate (On Windows: .\venv\Scripts\activate)
 
 3. Install the dependencies:
+
         Note: Pillow installation may require additional dependencies. See [here](https://askubuntu.com/questions/547656/install-pillow-on-ubuntu-14-04) for more info.
         $ pip install -r requirements.txt
 
